@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "1.0.0",
+  "skill": "aiphotoretouching-portrait-skill",
+  "scenario": "Executive LinkedIn Headshot Natural Skin & Under-Eye Retouch",
+  "tool": "https://aiphotoretouching.com/headshot-retouching",
+  "reference": "https://aiphotoretouching.com/methodology",
+  "input": {
+    "source": "ceo-studio-raw.png",
+    "resolution": "2400x3000",
+    "targets": [
+      "blemish-cleanup",
+      "soft-under-eye-lift",
+      "preserve-pores"
+    ],
+    "outputSpace": "sRGB"
+  },
+  "expectedQaOutcome": {
+    "plasticSkinScore": "0%",
+    "srgbEmbedded": true,
+    "fileSizeKb": "<= 1500"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "skill": "aiphotoretouching-portrait-skill",
+  "scenario": "Recovering Harsh Ring-Light Reflection on Anti-Reflective Glasses",
+  "tool": "https://aiphotoretouching.com/headshot-retouching",
+  "reference": "https://aiphotoretouching.com/methodology",
+  "input": {
+    "source": "interview-glasses-glare.jpg",
+    "preStep": "convert-display-p3-to-srgb",
+    "zoomQaPct": 200
+  },
+  "expectedQaOutcome": {
+    "symmetricCatchlights": true,
+    "intactEyelashes": true
+  }
+}

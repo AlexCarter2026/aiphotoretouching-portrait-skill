@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "1.0.0",
+  "skill": "aiphotoretouching-portrait-skill",
+  "scenario": "30-Person Company Team Headshot Color & Glare Standardization",
+  "tool": "https://aiphotoretouching.com/headshot-retouching",
+  "reference": "https://aiphotoretouching.com/methodology",
+  "input": {
+    "directory": "./team-shoot",
+    "whiteBalanceK": 5500,
+    "defects": [
+      "eyeglasses-glare",
+      "forehead-shine"
+    ],
+    "export": "2000x2000-jpeg-q94"
+  },
+  "expectedQaOutcome": {
+    "consistentSkinUndertone": true,
+    "uniformFraming": true
+  }
+}
